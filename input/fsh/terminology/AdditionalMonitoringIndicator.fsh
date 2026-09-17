@@ -8,7 +8,7 @@ Description: "Value Set for the Additional Monitoring Indicator from SMC"
 CodeSystem: ChSMCAdditionalMonitoringIndicatorCS
 Id: ch-SMC-additional-monitoring-indicator
 Title: "CH SMC - Additional Monitoring Indicator"
-Description: "CH - Standard Terms used in Switzerland (aggregations of codes of ValueSets Additional Monitoring Indicator"
+Description: "CH - Standard Terms used in Switzerland (aggregations of codes of ValueSets Additional Monitoring Indicator)"
 * ^experimental = false
 * ^caseSensitive = false
 * ^content = #complete

@@ -3,7 +3,7 @@ Parent: ClinicalUseDefinition
 Id: ch-idmp-clinicalusedefinition-indication
 Title: "ClinicalUseDefinition Indication"
 Description: "Profile of the ClinicalUseDefinition resource for representing an indication."
-* . ^short = "ClincalUseDefinition Indication"
+* . ^short = "ClinicalUseDefinition Indication"
 
 // Clinical particulars
 * type = #indication
