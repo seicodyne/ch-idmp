@@ -7,7 +7,6 @@ Constraint failed: eld-24: 'pattern[x] should be used rather than fixed[x] (fixe
 A definition for CodeSystem 'https://www.meddra.org' could not be found, so the code cannot be validated
 A definition for CodeSystem 'https://www.meddra.org' could not be found
 Das CodeSystem https://www.meddra.org ist unbekannt
-A definition for CodeSystem 'http://www.snomed.org/' version '1.0' could not be found%
 
 # https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/Publisher.20v2.2E0.2E24.20-.20error.20in.20local.20build/with/547712458
 The HTML fragment 'expansion-params.xhtml' is not included anywhere in the produced implementation guide

@@ -22,7 +22,7 @@ Description: "Defines basic constraints and extensions on the Organization resou
 * identifier[EMALocID] ^short = "EMALocID (Organisation Management System)"
 * identifier[EMALocID] ^definition = "See [EMALocID] (https://spor.ema.europa.eu/rmswi/#/)"
 * identifier[EMALocID].value 1..1
-* identifier[GLN] only GLNIdentifier
+* identifier[GLN] only CHIDMPGLNIdentifier
 * identifier[GLN] ^short = "Global Location Number (GLN)"
-* identifier[GLN] ^definition = "See [GLN] (http://fhir.ch/ig/ch-core/NamingSystem/gln)"
+* identifier[GLN] ^definition = "See [GLN](http://fhir.ch/ig/ch-idmp/NamingSystem/GLN)"
 * identifier[GLN].value 1..1

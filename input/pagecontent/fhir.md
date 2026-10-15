@@ -35,4 +35,5 @@ HL7 maintains the FHIR specification through an open, collaborative process. Con
 For more information, see the official specification:  
 - FHIR specifications by HL7: [https://hl7.org/fhir](https://hl7.org/fhir){:target="_blank"}
 - FHIR implementations in Switzerland: [https://fhir.ch/](https://fhir.ch/){:target="_blank"}
-- Published FHIR IG of FOPH/ePL: [https://fhir.ch/ig/ch-idmp/index.html](https://fhir.ch/ig/ch-idmp/index.html){:target="_blank"}
+- FHIR IG of FOPH/ePL: [https://fhir.ch/ig/ch-epl/1.0.1/index.html](https://fhir.ch/ig/ch-epl/1.0.1/index.html){:target="_blank"}
+- FHIR IG for IDMP in Switzerland (this IG): [https://fhir.ch/ig/ch-idmp/index.html](https://fhir.ch/ig/ch-idmp/index.html){:target="_blank"}

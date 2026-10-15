@@ -8,7 +8,7 @@ The introduction of ISO IDMP in Switzerland is planned, with Swissmedic preparin
 - **Schweizer Nationalrat - Antwort des Bundesrates zu IDMP vom 07.03.2022:**/ [https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20227054](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20227054){:target="_blank"}
 
 ### Stakeholder
-Different stakeholder are involved in the implementation of IDMP and FHIR in Switzerland. The main driver for the implementation of IDMP are:
+Different stakeholders are involved in the implementation of IDMP and FHIR in Switzerland. The main driver for the implementation of IDMP are:
 - Swissmedic
 - Federal Office of Public Health
 - Refdata Foundation
@@ -38,21 +38,29 @@ For more information see: [smc-idmp.html](smc-idmp.html)
 
 **The Federal Office of Public Health (FOPH)** is the Swiss federal authority responsible for public health policy, disease prevention, health data infrastructure, and digital transformation in the healthcare sector. It develops national standards, promotes interoperability, and ensures secure, legally compliant health data exchange.
 
-##### FOPH’s IDMP/FHIR Initiatives
+##### FOPH's IDMP/FHIR Initiatives
 
-FOPH is actively advancing the use of **ISO IDMP standards together with HL7 FHIR** (Fast Healthcare Interoperability Resources) to enable structured, interoperable medicinal product information exchange. This work includes the development of **FHIR Implementation Guides**, such as **CH EPL (Swiss Implementation Guide for the electronic specialities list)** (This FHIR-IG), which defines FHIR‑based representations of medicinal product data, including IDMP‑aligned elements for Switzerland’s reimbursed products list. This guide supports the data export of IDMP/FHIR‑based data from FOPH to the insurance companies and health care provided **Specialities List** in FHIR format.
+The Federal Office of Public Health (FOPH) plays an important role in advancing the use of structured medicinal product information in Switzerland, particularly in the context of reimbursement and the Specialities List (SL).
 
-The receipt of IDMP/FHIR‑based data from Swissmedic and marketing authorisation holders is not in the initial scope of the ePL project, as Swissmedic data export in FHIR will be established not earlier than 2028.
+Through the development of the [CH-EPL Implementation Guide](https://fhir.ch/ig/ch-epl/), the FOPH has established FHIR-based specifications for the exchange of medicinal product and reimbursement information.
 
-FOPH collaborates with other stakeholders — including Swissmedic, HL7 Switzerland, eHealth Suisse, and implementers — to align national exchange formats with international standards and ensure interoperability across healthcare IT systems.
+CH-EPL incorporates FHIR R5 medicinal product resources and IDMP-aligned data structures, providing an important technical foundation for the development of CH-IDMP.
 
-##### ePL Project (Electronic Plattform Leistungen)
+While CH-EPL primarily addresses FOPH-specific reimbursement and publication requirements, CH-IDMP aims to provide a common Swiss foundation for medicinal product information across different regulatory and healthcare use cases.
 
-The **Electronic Plattform Leistungen (ePL)** is a major FOPH‑led project to modernize and digitalize Switzerland’s **Specialities List (SL)** and other national healthcare lists such as the Mittel‑ und Gegenständeliste. It is part of the **DigiSanté** program and aims to provide a central digital platform with standardized **FHIR/API interfaces** for structured SL data delivery. This replacement of the traditional list publication will improve data quality, transparency, and automated reuse, while still offering Excel downloads during the transition. SL data will be structured according to IDMP standards and made available via FHIR from 1 January 2026 onwards.
+The two initiatives are therefore complementary, with the long-term objective of enabling specialised Implementation Guides such as CH-EPL to build upon reusable CH-IDMP profiles and terminology resources.
 
-The ePL project runs through 2027 and is intended to enhance efficiency, automation, and standardization in listings, reimbursement processes, and data sharing across healthcare stakeholders. 
+##### ePL Project (Electronic Platform for Benefits)
 
-For more information see: [https://fhir.ch/ig/ch-epl/index.html](https://fhir.ch/ig/ch-epl/index.html)
+The FOPH's Electronic Platform for Benefits (ePL) project aims to modernise the management and publication of the Swiss Specialities List and other reimbursement-related information.
+
+The project supports structured data publication and exchange through standardised electronic interfaces, including HL7 FHIR.
+
+The CH-EPL Implementation Guide defines the corresponding technical specifications for FOPH-related use cases, particularly the exchange and publication of reimbursement information.
+
+CH-IDMP builds upon relevant technical achievements of CH-EPL but has a broader scope, addressing the representation and exchange of medicinal product information independently of individual reimbursement processes.
+
+For further information, see the [CH-EPL Implementation Guide](https://fhir.ch/ig/ch-epl/).
 
 #### Refdata Foundation
 The Refdata Foundation is a non-profit organization that governs and maintains standardized reference data for the life sciences sector. Its mission is to ensure **consistent, high-quality, and internationally aligned data** for medicinal products, substances, and related entities. Through collaboration with regulatory authorities, industry, and stakeholders, the foundation supports **interoperability, compliance with standards like ISO IDMP, and efficient data exchange** across Switzerland and internationally.
@@ -75,7 +83,9 @@ The **IDMP User Group** is a dedicated community within Refdata focusing on the 
 The IDMP User Group acts as a bridge between **regulatory authorities, data providers, and implementers**, ensuring that Refdata remains compliant, interoperable, and up-to-date with global standards.
 
 ### Data Pipeline
-The following datapipeline overview illustrates the dataflow of medicinal product data in the Swiss health landscape. The focus of this FHIR-IG is the datacommunication between FOPH (3) and Health Insurance Companies (9).
+CH-IDMP aims to establish a common FHIR-based representation of medicinal product information that can support interoperability across these different organisations and data exchange processes.
+
+The following datapipeline overview illustrates the dataflow of medicinal product data in the Swiss health landscape. The focus of this FHIR-IG is the datacommunication between Swissmedic (2) and the Marketing Authorisation Holder (1).
 
 The red marked lines indicate all communications planned to be moved to FHIR within the next 5 - 10 years. This includes the following Organisations and steps:
 
@@ -85,12 +95,22 @@ The red marked lines indicate all communications planned to be moved to FHIR wit
 1. RefData Foundation
 1. Value-added Data Provider
 1. Medical Software Provider
-1. Helathcare Provider (Hospitals, Medical Office, Pharmacies, Residential Home)
+1. Healthcare Provider (Hospitals, Medical Office, Pharmacies, Residential Home)
 1. Care Receiver (Patient, Care giver)
 1. Health Insurance Companies
 
-FOPH is publishing the information on reimbursed products via the Spezialitätenliste website ((3) to www) and via FHIR ((3) - (9)).
-The Green arrows indicate the FHIR exchanges currently under development. They cover the data export by FOPH (this FHIR-IG), the data communication by Swissmedic (see [smc-idmp](smc-idmp.html)) and the export of strucuterd data by Refdata (SAI, Simis).
+The exchange of medicinal product information between these stakeholders is currently supported by different technical solutions and data formats.
+
+Several initiatives are working towards increased adoption of structured data exchange using HL7 FHIR and ISO IDMP principles.
+
+These include:
+
+- **Swissmedic:** Activities towards the adoption of IDMP standards for regulatory medicinal product information.
+- **FOPH:** Development of FHIR-based interfaces for the publication and exchange of reimbursement-related medicinal product information through CH-EPL.
+- **Refdata Foundation:** Initiatives supporting structured medicinal product reference data and its exchange with healthcare stakeholders.
+- **CH-IDMP:** Development of a common technical foundation to support interoperability across these initiatives.
+
+The diagram illustrates the broader Swiss medicinal product information ecosystem. It does not imply that all depicted data flows are already implemented using FHIR or that their implementation is within the scope of the current CH-IDMP release.
 
 {% include img.html img="medicinal-product-data-pipeline-ch.png" caption="Fig. 1: Data Pipeline" width="100%" %}
 

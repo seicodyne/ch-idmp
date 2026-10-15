@@ -1,49 +1,72 @@
 ### Introduction
-CH IDMP is a project of the Refdata Foundation Switzerland to enable stuctured datacommunication of medicinal product information in IDMP/FHIR. 
 
-This is a draft implementation guide as basis for the first IDMP pilot project planned for the year 2027. 
+The CH-IDMP Implementation Guide defines a harmonised FHIR R5 representation of medicinal product information in Switzerland, based on the ISO Identification of Medicinal Products (IDMP) standards.
 
-#### FHIR resources for IDMP
-This implementation guide uses the following FHIR resource to represent the context of the international ISO IDMP (Identification of Medicinal Products) standard:
+The objective of CH-IDMP is to establish a common technical foundation for the structured representation and exchange of medicinal product data among regulatory authorities, pharmaceutical companies, reference data providers, healthcare organisations, and other stakeholders.
 
-This implementation guide is dependent on 
-- [FHIR Medicinal Product Definition](https://hl7.org/fhir/medicinalproductdefinition.html)
-- [FHIR Regulated Authorization](https://hl7.org/fhir/regulatedauthorization.html)
-- [FHIR Packaged Product Definition](https://hl7.org/fhir/packagedproductdefinition.html)
-- [FHIR Manufactured Item Definition](https://hl7.org/fhir/manufactureditemdefinition.html)
-- [FHIR Administrable Product Definition](https://hl7.org/fhir/administrableproductdefinition.html)
-- [FHIR Ingredient](https://hl7.org/fhir/ingredient.html)
-- [FHIR Substance Definition](https://hl7.org/fhir/substancedefinition.html)
-- and [FHIR Clinical Use Definition](https://hl7.org/fhir/clinicalusedefinition.html)
+CH-IDMP provides reusable FHIR profiles, extensions, terminology bindings, and examples to support consistent and interoperable implementations across the Swiss healthcare and regulatory ecosystem.
 
-which describe the international context, especially related to IDMP.
+The Implementation Guide is being developed through a collaborative initiative coordinated by the IDMP User Group of the Refdata Foundation. Its initial application is intended to support the planned Swiss IDMP pilot project.
+
+The development of CH-IDMP builds upon existing Swiss FHIR initiatives, particularly CH-EPL, while establishing a foundation for broader IDMP use cases.
+
+For further information about the origins, governance, and intended future architecture of CH-IDMP, see [Background and Governance](project.html#background-and-governance).
+
+#### FHIR Resources for IDMP
+
+CH-IDMP is based on HL7 FHIR R5, which provides a comprehensive set of resources for the structured representation of medicinal product information aligned with ISO IDMP.
+
+The following FHIR resources provide the main building blocks for CH-IDMP:
+
+- [MedicinalProductDefinition](https://hl7.org/fhir/R5/medicinalproductdefinition.html) – Identification and description of medicinal products.
+- [RegulatedAuthorization](https://hl7.org/fhir/R5/regulatedauthorization.html) – Regulatory authorisations and related information.
+- [PackagedProductDefinition](https://hl7.org/fhir/R5/packagedproductdefinition.html) – Packaging and packaged medicinal product information.
+- [ManufacturedItemDefinition](https://hl7.org/fhir/R5/manufactureditemdefinition.html) – Manufactured items and their characteristics.
+- [AdministrableProductDefinition](https://hl7.org/fhir/R5/administrableproductdefinition.html) – Pharmaceutical products as intended for administration.
+- [Ingredient](https://hl7.org/fhir/R5/ingredient.html) – Active and other ingredients of medicinal products.
+- [ClinicalUseDefinition](https://hl7.org/fhir/R5/clinicalusedefinition.html) – Clinical indications, contraindications, interactions, and other clinical uses.
+
+CH-IDMP defines Swiss-specific profiles and constraints based on these resources to support consistent medicinal product data exchange.
+Substances are currently represented through coded concepts in `Ingredient.substance.code`. A dedicated `SubstanceDefinition` profile is not part of the current CH-IDMP release.
+For the technical definitions, see the [Artifacts](artifacts.html) section.
 
 ### Documentation
-This implementation guide describes mainly the exchange formats for the Swiss IDMP Pilot Project. 
 
-The following documents have been defined (and described in more detail on the respective subsections):
+This Implementation Guide defines FHIR R5 profiles, extensions, terminology resources, and implementation guidance for the structured representation and exchange of medicinal product information in Switzerland.
+
+It provides a common technical foundation for Swiss IDMP implementations, including the Swiss IDMP pilot project and future regulatory and healthcare use cases.
+
+The documentation includes:
+
+#### The IDMP implementations
+
+- **[Project Description](project.html):** Project background, objectives, governance, and pilot activities.
+- **[Swiss IDMP Implementation](smc-idmp.html): Overview of the IDMP implementation in Switzerland
+- **[EMA IDMP Implementation](ema-idmp.html): Introduction of the IDMP implementation by the European Medicines Agency for the European Union.
+- **[Swissmedic IDMP Implementation](idmp.html): Introduction of the IDMP implementation by Swissmedic for Switzerland
+- **[Artifacts](artifacts.html): FHIR profiles, extensions, terminology resources, and examples.
+
 #### The related projects and standards
-1. [FOPH ePL](https://fhir.ch/ig/ch-epl/index.html): Description and summary of the scope ePL project of FOPH (Federal Office of Public Health) 
-2. [HL7 FHIR Standard](fhir.html): Short description and explanation of the FHIR standard.
-3. [ISO IDMP Standard (ISO 11615)](idmp.html): Introduction into the IDMP standard of ISO.
-4. [IDMP and FHIR](fhir-idmp.html): Explanation on how IDMP is build in FHIR.
 
-#### The IDMP implentations
-5. [Swiss IDMP Implementation](ch-idmp.html): Overview of the IDMP implementation in Switzerland
-6. [EMA IDMP Implementation](ema-idmp.html): Introduction of the IDMP implemantation by the European Medicines Agency for the European Union.
-7. [Swissmedic IDMP Implementation](idmp.html): Introduction of the IDMP implementation by Swissmedic for Switzerland
+- **[FOPH ePL](https://fhir.ch/ig/ch-epl/index.html): Description and summary of the scope ePL project of FOPH (Federal Office of Public Health) 
+- **[HL7 FHIR Standard](fhir.html): Short description and explanation of the FHIR standard.
+- **[ISO IDMP Standard (ISO 11615)](idmp.html): Introduction into the IDMP standard of ISO.
+- **[IDMP and FHIR](fhir-idmp.html): Explanation on how IDMP is represented using FHIR.
+
 
 <div markdown="1" class="stu-note">
+This Implementation Guide underwent an informative ballot by HL7 Switzerland from August 4, 2026, to September 30, 2026. Feedback and change proposals can be submitted through the "Propose a change" link in the footer.
 
-[Changelog](changelog.html) with significant changes, open and closed issues.
+See the [Changelog](changelog.html) for significant changes and the status of open and closed issues.
 
 </div>
 
 **Download**: You can download this implementation guide in the [npm format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](package.tgz).
 
-**Download**: You can download this implementation guide as an htmp zip]from [here](full-ig.zip).
+<!--  **Download**: You can download this implementation guide as an HTML ZIP]from [here](full-ig.zip). -->
 
 ### Collaboration
+
 This guide is the product of collaborative work undertaken with participants from:
 
 * [Refdata Foundation Switzerland](https://www.refdata.ch)
@@ -56,6 +79,7 @@ This guide is the product of collaborative work undertaken with participants fro
 * [Federal Office of Public Health](https://www.bag.admin.ch)
 
 ### IP Statements
+
 This document is licensed under Creative Commons "No Rights Reserved" ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)).
 
 HL7®, HEALTH LEVEL SEVEN®, FHIR® and the FHIR <img src="icon-fhir-16.png" style="float: none; margin: 0px; padding: 0px; vertical-align: bottom"/>&reg; are trademarks owned by Health Level Seven International, registered with the United States Patent and Trademark Office.
@@ -70,7 +94,7 @@ HL7®, HEALTH LEVEL SEVEN®, FHIR® and the FHIR <img src="icon-fhir-16.png" sty
 
 {% include dependency-table.xhtml %}
 
-CH-IDMP currently has no dependency on ch-core, as ch-core is based on FHIR R4, whereas CH-IDMP is based on R5. The use of R5 was necessary because IDMP support is only available from R5 onwards.
+CH-IDMP currently has no dependency on CH Core because the published CH Core Implementation Guide is based on FHIR R4, whereas CH-IDMP uses FHIR R5. FHIR R5 provides the medicinal product definition resources required for the IDMP representation used in CH-IDMP.
 
 ### Globals Table
 

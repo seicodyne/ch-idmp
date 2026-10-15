@@ -1,25 +1,21 @@
 Instance: LOC
 InstanceOf: NamingSystem
 Title: "LOC Identifier"
-Description: "Identifier holding a number for LocID (Location Identifier of the European Medicines Agency - Organisation Management System OMS)"
+Description: "Identifier for the Location ID (LocID) assigned by the European Medicines Agency Organisation Management Service (OMS)."
 Usage: #definition
 
 * name = "LocID"
 * status = #active
 * kind = #identifier
 * date = "2025-04-25"
-* uniqueId[+].type = #oid
-* uniqueId[=].value = "1.2.276.0.76"
-* uniqueId[=].preferred = true
 * uniqueId[+].type = #uri
-* uniqueId[=].value = "https://spor.ema.europa.eu/v1/locations"
-* uniqueId[=].preferred = false
-
+* uniqueId[=].value = "http://spor.ema.europa.eu/v1/locations"
+* uniqueId[=].preferred = true
 
 Instance: GLN
 InstanceOf: NamingSystem
 Title: "GLN Identifier"
-Description: "Identifier holding a number for GLN (Global Location Number)"
+Description: "Identifier for the GS1 Global Location Number (GLN)."
 Usage: #definition
 
 * name = "GLNIdentifier"
@@ -31,7 +27,7 @@ Usage: #definition
 * uniqueId[=].preferred = true
 * uniqueId[+].type = #uri
 * uniqueId[=].value = "urn:oid:2.51.1.3"
-* uniqueId[=].preferred = false
+* uniqueId[=].preferred = true
 
 
 Instance: Dossier
@@ -63,16 +59,16 @@ Usage: #definition
 * kind = #identifier
 * date = "2025-04-25"
 * uniqueId[+].type = #oid
-* uniqueId[=].value = "2.51.1.1"
+* uniqueId[=].value = "1.3.160"
 * uniqueId[=].preferred = true
 * uniqueId[+].type = #uri
-* uniqueId[=].value = "urn:oid:2.51.1.1"
-* uniqueId[=].preferred = false
+* uniqueId[=].value = "https://www.gs1.org/gtin"
+* uniqueId[=].preferred = true
 
 
 Instance: MPID
 InstanceOf: NamingSystem
-Title: "Medical Product Identifier"
+Title: "Medicinal Product Identifier"
 Description: "Temporary Identifier in this implementation guide until officially released by Swissmedic"
 Usage: #definition
 
@@ -92,7 +88,7 @@ Title: "Clinical Product Identifier"
 Description: "Temporary Identifier in this implementation guide until officially released by Swissmedic"
 Usage: #definition
 
-* name = "CPID"
+* name = "PCID"
 * status = #draft
 * kind = #identifier
 * date = "2025-10-28"
@@ -124,7 +120,7 @@ Title: "Marketing Authorisation Number"
 Description: "Temporary Identifier in this implementation guide until officially released by Swissmedic"
 Usage: #definition
 
-* name = "PhPID"
+* name = "AuthNo"
 * status = #draft
 * kind = #identifier
 * date = "2025-10-28"

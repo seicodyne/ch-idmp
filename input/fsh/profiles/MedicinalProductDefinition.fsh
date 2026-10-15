@@ -93,10 +93,10 @@ Description: "Profile of the MedicinalProductDefinition resource for representin
 * classification[ATC].coding.code 1..
 
 // Therapeutic Product code
-* classification[MedicinalProductCategory].coding 1..
-* classification[MedicinalProductCategory].coding.system 1..
-* classification[MedicinalProductCategory].coding.system = $SMC-MedicinalProductCategoryCS (exactly)
-* classification[MedicinalProductCategory].coding.code 1..
+//* classification[TherapeuticProductCode].coding 1..
+//* classification[TherapeuticProductCode].coding.system 1..
+//* classification[TherapeuticProductCode].coding.system = $SMC-TherapeuticProductCodeCS (exactly)
+//* classification[TherapeuticProductCode].coding.code 1..
 
 // Medicinal Product Name
 
@@ -140,20 +140,25 @@ Description: "Profile of the MedicinalProductDefinition resource for representin
 // Marketing Status Country
 * marketingStatus.country = $country#CH
 
-// Marketing Status
-* status from ChSMCMarketingStatusVS (required)
-* marketingStatus.status.coding 0..*
-* marketingStatus.status.coding ^slicing.discriminator[+].type = #value
-* marketingStatus.status.coding ^slicing.discriminator[=].path = "system"
+// Marketing Status - Swissmedic and Refdata codings
+* marketingStatus.status.coding 1..*
+* marketingStatus.status.coding ^slicing.discriminator[0].type = #value
+* marketingStatus.status.coding ^slicing.discriminator[0].path = "system"
 * marketingStatus.status.coding ^slicing.rules = #open
-* marketingStatus.status.coding contains 
+* marketingStatus.status.coding contains
     SMC 0..1 and
     Refdata 0..1
-* marketingStatus.status.coding[SMC].system 0..1
-* marketingStatus.status.coding[SMC].system = $SMC-MarketingStatusCS
-* marketingStatus.status.coding[SMC].code 0..1
-* marketingStatus.status.coding[Refdata].system 0..1
-* marketingStatus.status.coding[Refdata].system = $Refdata-MarketingStatusCS
-* marketingStatus.status.coding[Refdata].code 0..1
+
+// Swissmedic Marketing Status
+* marketingStatus.status.coding[SMC] from ChSMCMarketingStatusVS (required)
+* marketingStatus.status.coding[SMC].system 1..1
+* marketingStatus.status.coding[SMC].system = $SMC-MarketingStatusCS (exactly)
+* marketingStatus.status.coding[SMC].code 1..1
+
+// Refdata Marketing Status
+* marketingStatus.status.coding[Refdata] from ChRefdataMarketingStatusVS (required)
+* marketingStatus.status.coding[Refdata].system 1..1
+* marketingStatus.status.coding[Refdata].system = $Refdata-MarketingStatusCS (exactly)
+* marketingStatus.status.coding[Refdata].code 1..1
 
 // Documentation: Marketing Status is sliced as the status for Medicinal Products is using a different code system as the status of the Packaged Medicinal Products

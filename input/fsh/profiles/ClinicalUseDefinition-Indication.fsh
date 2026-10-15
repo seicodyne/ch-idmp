@@ -3,7 +3,7 @@ Parent: ClinicalUseDefinition
 Id: ch-idmp-clinicalusedefinition-indication
 Title: "ClinicalUseDefinition Indication"
 Description: "Profile of the ClinicalUseDefinition resource for representing an indication."
-* . ^short = "ClincalUseDefinition Indication"
+* . ^short = "ClinicalUseDefinition Indication"
 
 // Clinical particulars
 * type = #indication
@@ -22,10 +22,10 @@ Description: "Profile of the ClinicalUseDefinition resource for representing an 
 * indication.diseaseSymptomProcedure.concept.coding ^slicing.discriminator[=].path = "system"
 * indication.diseaseSymptomProcedure.concept.coding ^slicing.rules = #open
 * indication.diseaseSymptomProcedure.concept.coding contains 
-    SMC 0..1
-* indication.diseaseSymptomProcedure.concept.coding[SMC].system 1..
-* indication.diseaseSymptomProcedure.concept.coding[SMC].system = $mdr
-* indication.diseaseSymptomProcedure.concept.coding[SMC].code 1..
+    MedDRA 0..1
+* indication.diseaseSymptomProcedure.concept.coding[MedDRA].system 1..
+* indication.diseaseSymptomProcedure.concept.coding[MedDRA].system = $mdr (exactly)
+* indication.diseaseSymptomProcedure.concept.coding[MedDRA].code 1..
 
 // Comorbidity
 * indication.comorbidity.concept 1..
@@ -34,12 +34,14 @@ Description: "Profile of the ClinicalUseDefinition resource for representing an 
 * indication.comorbidity.concept.coding ^slicing.discriminator[=].path = "system"
 * indication.comorbidity.concept.coding ^slicing.rules = #open
 * indication.comorbidity.concept.coding contains 
-    SMC 0..1
-* indication.comorbidity.concept.coding[SMC].system 1..
-* indication.comorbidity.concept.coding[SMC].system = $mdr
-* indication.comorbidity.concept.coding[SMC].code 1..
+    MedDRA 0..1
+* indication.comorbidity.concept.coding[MedDRA].system 1..
+* indication.comorbidity.concept.coding[MedDRA].system = $mdr (exactly)
+* indication.comorbidity.concept.coding[MedDRA].code 1..
 
 // Intended effect 
 * indication.intendedEffect from EMAIntendedEffectVS (required)
 
-// Description: Indication and Comorbidity are sliced as the code system of Snomed is used by other organisations such as FOPH
+// Indication and comorbidity codings are sliced by code system.
+// MedDRA is used for the defined slices, while open slicing allows
+// additional terminology systems, such as SNOMED CT, where applicable (e.g. used by FOPH).

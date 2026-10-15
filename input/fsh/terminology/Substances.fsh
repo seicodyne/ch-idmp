@@ -19113,7 +19113,7 @@ Description: "CH - Standard Terms used in Switzerland (aggregations of codes of 
 * #0282IF4JC8 "Siremadlin"
 * #0XPX99P4ZT "Siremadlin succinate"
 * #RM898LZ4SI "Sirexatamab"
-* #86FCX28PTU "siRNA against against vascular endothelial growth factor receptor 1 mRNA"
+* #86FCX28PTU "siRNA against vascular endothelial growth factor receptor 1 mRNA"
 * #W36ZG6FT64 "Sirolimus"
 * #S9ZBQ4F25R "Sirpefenicol"
 * #9GGE6A0ZMK "Sirpiglenastat"

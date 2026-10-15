@@ -38,7 +38,7 @@ Captures high-level information on the product, i.e., **the product available at
 - **Product Cross-References:** References to other products related to this product.  
 - **Product Classification:** Classifications and additional identifiers, e.g., ATC code, Index Therapeuticus, Therapeutic Product Code.  
 - **Medicinal Product Name:** Details of the product name, including parts of the name.  
-  - **Country/Language:** Additional information, e.g., the language of the name.  
+- **Country/Language:** Additional information, e.g., the language of the name.  
 - **Orphan Designation:** Authorisation status as an orphan product, if applicable.  
 - **Attached Document:** Metadata for attached documents, such as the package leaflet.  
 - **Master File:** Information on related master files (e.g., pharmacovigilance master files).  
@@ -177,7 +177,8 @@ The base data model for this Swiss ISO-IDMP FHIR IG is based on ISO 11615. The s
 #### HL7
 - FHIR specifications by HL7: [https://hl7.org/fhir](https://hl7.org/fhir){:target="_blank"}
 - FHIR implementations in Switzerland: [https://fhir.ch/](https://fhir.ch/){:target="_blank"}
-- Published FHIR IG of FOPH/ePL: [https://fhir.ch/ig/ch-idmp/index.html](https://fhir.ch/ig/ch-idmp/index.html){:target="_blank"}
+- FHIR IG of FOPH/ePL: [https://fhir.ch/ig/ch-epl/1.0.1/index.html](https://fhir.ch/ig/ch-epl/1.0.1/index.html){:target="_blank"}
+- FHIR IG for IDMP in Switzerland (this IG): [https://fhir.ch/ig/ch-idmp/index.html](https://fhir.ch/ig/ch-idmp/index.html){:target="_blank"}
 
 #### FOPH
 - FOPH ePL official project page: [https://www.bag.admin.ch/de/elektronische-plattform-leistungen-epl](https://www.bag.admin.ch/de/elektronische-plattform-leistungen-epl){:target="_blank"}

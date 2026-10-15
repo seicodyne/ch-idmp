@@ -55,7 +55,7 @@ Description: "Comprehensive Sample Combipack 20 mg Vaginal Salbe und 100 mg Vagi
 * subject = Reference(Comprehensive-Sample-Combipack) 
 
 // Therapeutic Indication.Indication as "Disease / Symptom / Procedure", and Therapeutic Indication.Indication Text
-* indication.diseaseSymptomProcedure.concept = $mdr#IND-10079528 "Bacterial vulvovaginitis"
+* indication.diseaseSymptomProcedure.concept = $mdr#10079528 "Bacterial vulvovaginitis"
 
 // Comorbidity
 * indication.comorbidity.concept = $mdr#10046571 "Urinary tract infection"

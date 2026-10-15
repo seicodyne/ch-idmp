@@ -14,21 +14,26 @@ Description: "Profile of the PackagedProductDefinition resource for representing
 // Country
 * marketingStatus.country = $country#CH
 
-// Marketing status
-* marketingStatus.status from ChRefdataMarketingStatusVS (required)
-* marketingStatus.status.coding 0..*
-* marketingStatus.status.coding ^slicing.discriminator[+].type = #value
-* marketingStatus.status.coding ^slicing.discriminator[=].path = "system"
+// Marketing Status - Swissmedic and Refdata codings
+* marketingStatus.status.coding 1..*
+* marketingStatus.status.coding ^slicing.discriminator[0].type = #value
+* marketingStatus.status.coding ^slicing.discriminator[0].path = "system"
 * marketingStatus.status.coding ^slicing.rules = #open
-* marketingStatus.status.coding contains 
-        SMC 0..1 and
-        Refdata 0..1
-* marketingStatus.status.coding[SMC].system 0..1
-* marketingStatus.status.coding[SMC].system = $SMC-MarketingStatusCS
-* marketingStatus.status.coding[SMC].code 0..1
-* marketingStatus.status.coding[Refdata].system 0..1
-* marketingStatus.status.coding[Refdata].system = $Refdata-MarketingStatusCS
-* marketingStatus.status.coding[Refdata].code 0..1
+* marketingStatus.status.coding contains
+    SMC 0..1 and
+    Refdata 0..1
+
+// Swissmedic Marketing Status
+* marketingStatus.status.coding[SMC] from ChSMCMarketingStatusVS (required)
+* marketingStatus.status.coding[SMC].system 1..1
+* marketingStatus.status.coding[SMC].system = $SMC-MarketingStatusCS (exactly)
+* marketingStatus.status.coding[SMC].code 1..1
+
+// Refdata Marketing Status
+* marketingStatus.status.coding[Refdata] from ChRefdataMarketingStatusVS (required)
+* marketingStatus.status.coding[Refdata].system 1..1
+* marketingStatus.status.coding[Refdata].system = $Refdata-MarketingStatusCS (exactly)
+* marketingStatus.status.coding[Refdata].code 1..1
 
 // Packaging Type
 * packaging.type from EdqmPackagingVS (required)
