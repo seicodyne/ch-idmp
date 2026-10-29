@@ -14,11 +14,11 @@ Description: "Padcev 30 mg, Pulver für ein Konzentrat zur Herstellung einer Inf
 * entry[+]
   * insert bundleEntry(DocumentReference, DocRef-FI-Padcev)
 * entry[+]
-  * insert bundleEntry(RegulatedAuthorisation, MA-6829104)
+  * insert bundleEntry(RegulatedAuthorization, MA-6829104)
 * entry[+]
   * insert bundleEntry(PackagedProductDefinition, PMP-Enfortumabum-vedotinum-30-Powder)
 * entry[+]
-  * insert bundleEntry(RegulatedAuthorisation, MA-68291002)
+  * insert bundleEntry(RegulatedAuthorization, MA-68291002)
 * entry[+]
   * insert bundleEntry(ManufacturedItemDefinition, MI-Enfortumabum-vedotinum-30-Powder) 
 * entry[+]

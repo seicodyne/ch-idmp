@@ -16,11 +16,11 @@ Description: "Xospata 40 mg, Filmtabletten: Example of a Bundle"
 * entry[+]
   * insert bundleEntry(DocumentReference, DocRef-PI-Xospata)
 * entry[+]
-  * insert bundleEntry(RegulatedAuthorisation, MA-6721101)
+  * insert bundleEntry(RegulatedAuthorization, MA-6721101)
 * entry[+]
   * insert bundleEntry(PackagedProductDefinition, PMP-Gilteritinibi-hemifumaras-40-Filmcoatedtablet)
 * entry[+]
-  * insert bundleEntry(RegulatedAuthorisation, MA-67211001)
+  * insert bundleEntry(RegulatedAuthorization, MA-67211001)
 * entry[+]
   * insert bundleEntry(ManufacturedItemDefinition, MI-Gilteritinibi-hemifumaras-40-Filmcoatedtablet) 
 * entry[+]
