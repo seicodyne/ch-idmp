@@ -41,7 +41,7 @@ The documentation includes:
 #### The IDMP implementations
 
 - **[Project Description](project.html):** Project background, objectives, governance, and pilot activities.
-- **[Swiss IDMP Implementation](smc-idmp.html): Overview of the IDMP implementation in Switzerland
+- **[Swissmedic IDMP Implementation](smc-idmp.html): Overview of the IDMP implementation by Swissmedic for Switzerland
 - **[EMA IDMP Implementation](ema-idmp.html): Introduction of the IDMP implementation by the European Medicines Agency for the European Union.
 - **[Swissmedic IDMP Implementation](idmp.html): Introduction of the IDMP implementation by Swissmedic for Switzerland
 - **[Artifacts](artifacts.html): FHIR profiles, extensions, terminology resources, and examples.

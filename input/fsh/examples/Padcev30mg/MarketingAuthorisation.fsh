@@ -3,8 +3,6 @@ InstanceOf: CHIDMPRegulatedAuthorization
 Usage: #example
 Title: "6829104"
 Description: "Padcev 30 mg, Pulver für ein Konzentrat zur Herstellung einer Infusionslösung"
-* contained[+] = holder-Astellas-Pharma-AG
-* contained[+] = regulator-SMC
 
 // Marketing Authorisation
 * identifier.system = $AuthNo
@@ -18,8 +16,8 @@ Description: "Padcev 30 mg, Pulver für ein Konzentrat zur Herstellung einer Inf
 * validityPeriod.end = "2026-11-08" // Validity Period End
 
 // Organisations
-* holder.reference = "#holder-Astellas-Pharma-AG" // Marketing Authorisation Holder
-* regulator.reference = "#regulator-SMC" // Medicines Regulatory Agency
+* holder = Reference(holder-Astellas-Pharma-AG)
+* regulator = Reference(regulator-SMC)
 
 // ---------------------------------------------------------------------------------------------------------------------------
 
@@ -28,8 +26,6 @@ InstanceOf: CHIDMPRegulatedAuthorization
 Usage: #example
 Title: "68291002"
 Description: "Padcev 20 mg, Pulver für ein Konzentrat zur Herstellung einer Infusionslösung"
-* contained[+] = holder-Astellas-Pharma-AG
-* contained[+] = regulator-SMC
 
 // Marketing Authorisation
 * identifier.system = $AuthNo
@@ -43,5 +39,5 @@ Description: "Padcev 20 mg, Pulver für ein Konzentrat zur Herstellung einer Inf
 * validityPeriod.end = "2026-11-08" // Validity Period End
 
 // Organisation
-* holder.reference = "#holder-Astellas-Pharma-AG" // Marketing Authorisation Holder
-* regulator.reference = "#regulator-SMC" // Medicines Regulatory Agency
+* holder = Reference(holder-Astellas-Pharma-AG)
+* regulator = Reference(regulator-SMC)

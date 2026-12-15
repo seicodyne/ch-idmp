@@ -1,6 +1,6 @@
 ValueSet: ChSMCAuthorisedPharmaceuticalDoseFormVS
 Id: ch-SMC-authorised-pharmaceutical-dose-form
-Title: "CH SMC - Authorised Pharmaceutical Dose Form"
+Title: "CH SMC - Authorised Pharmaceutical Dose Form ValueSet"
 Description: "Value Set for the Authorised Pharmaceutical Dose Form from SMC used by FOPH"
 * ^experimental = false
 * include codes from valueset EdqmPharmaceuticalDoseFormVS

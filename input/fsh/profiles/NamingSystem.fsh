@@ -30,24 +30,6 @@ Usage: #definition
 * uniqueId[=].preferred = true
 
 
-Instance: Dossier
-InstanceOf: NamingSystem
-Title: "FOPH Dossier Number"
-Description: "Identifier holding the Dossier number of FOPH"
-Usage: #definition
-
-* name = "FOPHDossierNumber"
-* status = #active
-* kind = #identifier
-* date = "2025-04-25"
-* uniqueId[+].type = #oid
-* uniqueId[=].value = "2.16.756.1"
-* uniqueId[=].preferred = true
-* uniqueId[+].type = #uri
-* uniqueId[=].value = "urn:oid:2.16.756.1"
-* uniqueId[=].preferred = false
-
-
 Instance: GTIN
 InstanceOf: NamingSystem
 Title: "Global Trade Item Number"
@@ -92,7 +74,7 @@ Usage: #definition
 * status = #draft
 * kind = #identifier
 * date = "2025-10-28"
-* usage = "Used to identify clinical products per ISO 11616 (CPID)."
+* usage = "Used to identify packaged products per ISO 11615 (PCID)."
 * uniqueId[+].type = #uri
 * uniqueId[=].value = "http://fhir.ch/ig/ch-idmp/sid/pcid"
 * uniqueId[=].preferred = true

@@ -1,9 +1,9 @@
 Profile: CHIDMPClinicalUseDefinitionIndication
 Parent: ClinicalUseDefinition
 Id: ch-idmp-clinicalusedefinition-indication
-Title: "ClinicalUseDefinition Indication"
+Title: "CH IDMP ClinicalUseDefinition Indication"
 Description: "Profile of the ClinicalUseDefinition resource for representing an indication."
-* . ^short = "ClinicalUseDefinition Indication"
+* . ^short = "CH IDMP ClinicalUseDefinition Indication"
 
 // Clinical particulars
 * type = #indication

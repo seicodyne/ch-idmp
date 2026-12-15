@@ -1,6 +1,6 @@
 ValueSet: EdqmPackagingVS
 Id: edqm-packaging
-Title: "EDQM - Packaging"
+Title: "EDQM - Packaging ValueSet"
 Description: "Value Set for the Packaging from EDQM used by SMC"
 * ^experimental = false
 * ^identifier.use = #official

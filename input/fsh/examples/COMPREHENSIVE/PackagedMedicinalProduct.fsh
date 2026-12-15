@@ -1,7 +1,7 @@
 Instance: PMP-Comprehensive-Sample-Combipack
 InstanceOf: CHIDMPPackagedProductDefinition
 Usage: #example
-Title: "CH-56891003"
+Title: "CH-123456002"
 Description: "Comprehensive Sample Combipack: Example of a PackagedProductDefinition (Packaged Medicinal Product)"
 
 // Packaged Medicinal Product
@@ -70,7 +70,7 @@ Description: "Comprehensive Sample Combipack: Example of a PackagedProductDefini
 
 // Packaged Medicinal Product.Marketing Status
 * marketingStatus[+].country = $country#CH "Switzerland"
-* marketingStatus[=].status.coding[Refdata] = $Refdata-MarketingStatusCS#756002026002 "Marketed"
+* marketingStatus[=].status.coding[0] = $Refdata-MarketingStatusCS#756002026002 "Marketed"
 // Marketing Status Date
 * marketingStatus[=].dateRange.start = "2020-09-24"
 * marketingStatus[=].dateRange.end = "2026-12-31"

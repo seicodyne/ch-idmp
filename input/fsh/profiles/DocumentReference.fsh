@@ -1,9 +1,9 @@
 Profile: CHIDMPDocumentReference
 Parent: DocumentReference
 Id: ch-idmp-documentreference
-Title: "DocumentReference"
+Title: "CH IDMP DocumentReference"
 Description: "Profile of the DocumentReference resource for representing professional information and patient information as attachments."
-* . ^short = "DocumentReference"
+* . ^short = "CH IDMP DocumentReference"
 
 // (Attached socument) Type
 * type 1..

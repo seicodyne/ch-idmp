@@ -1,13 +1,13 @@
 ValueSet: ChSMCMedicinalProductCategoryVS
 Id: ch-SMC-MedicinalProductCategory
-Title: "CH SMC - MedicinalProductCategory"
+Title: "CH SMC - MedicinalProductCategory ValueSet"
 Description: "Value Set for the MedicinalProductCategory from SMC"
 * ^experimental = false
 * include codes from system ChSMCMedicinalProductCategoryCS
 
 CodeSystem: ChSMCMedicinalProductCategoryCS
 Id: ch-SMC-MedicinalProductCategory
-Title: "CH SMC - MedicinalProductCategory"
+Title: "CH SMC - MedicinalProductCategory CodeSystem"
 Description: "CH - Standard Terms used in Switzerland (aggregations of codes of ValueSets MedicinalProductCategory)"
 * ^experimental = false
 * ^caseSensitive = false

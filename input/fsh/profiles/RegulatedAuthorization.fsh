@@ -1,11 +1,9 @@
 Profile: CHIDMPRegulatedAuthorization
 Parent: RegulatedAuthorization
 Id: ch-idmp-regulatedauthorization
-Title: "RegulatedAuthorization"
+Title: "CH IDMP RegulatedAuthorization"
 Description: "Profile of the RegulatedAuthorization resource for representing the market authorization of a (packaged) medicinal product."
-* . ^short = "RegulatedAuthorization"
-
-* contained
+* . ^short = "CH IDMP RegulatedAuthorization"
 
 //Reference(MedicinalProductDefinition | BiologicallyDerivedProduct | NutritionProduct | PackagedProductDefinition | ManufacturedItemDefinition | Ingredient | SubstanceDefinition | DeviceDefinition | ResearchStudy | ActivityDefinition | PlanDefinition | ObservationDefinition | Practitioner | Organization | Location)
 * subject only Reference(CHIDMPMedicinalProductDefinition or CHIDMPPackagedProductDefinition or CHIDMPManufacturedItemDefinition or CHIDMPIngredient)
@@ -31,7 +29,7 @@ Description: "Profile of the RegulatedAuthorization resource for representing th
 //* status.coding[SMC].code 1..
 
 // Marketing authorisation holder (Organisation)
-* holder ^type.aggregation = #contained
+* holder only Reference(CHIDMPOrganization)
 
 // Medicines Regulatory Agency (Orgsanisation)
-* regulator ^type.aggregation = #contained
+* regulator only Reference(CHIDMPOrganization)

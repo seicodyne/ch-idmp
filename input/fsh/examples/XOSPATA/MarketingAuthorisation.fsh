@@ -3,8 +3,6 @@ InstanceOf: CHIDMPRegulatedAuthorization
 Usage: #example
 Title: "6721101"
 Description: "Xospata 40 mg, Filmtabletten: Example of a RegulatedAuthorization (Marketing Authorization)"
-* contained[+] = holder-Astellas-Pharma-AG
-* contained[+] = regulator-SMC
 
 // Marketing Authorisation
 * identifier.system = $AuthNo
@@ -18,8 +16,8 @@ Description: "Xospata 40 mg, Filmtabletten: Example of a RegulatedAuthorization 
 //* validityPeriod.end = "tbd" // Validity Period End
 
 // Organisations
-* holder.reference = "#holder-Astellas-Pharma-AG" // Marketing Authorisation Holder
-* regulator.reference = "#regulator-SMC" // Medicines Regulatory Agency
+* holder = Reference(holder-Astellas-Pharma-AG)
+* regulator = Reference(regulator-SMC)
 
 // ---------------------------------------------------------------------------------------------------------------------------
 
@@ -28,8 +26,6 @@ InstanceOf: CHIDMPRegulatedAuthorization
 Usage: #example
 Title: "67211001"
 Description: "Xospata 40 mg, Filmtabletten: Example of a RegulatedAuthorization (Marketing Authorization)"
-* contained[+] = holder-Astellas-Pharma-AG
-* contained[+] = regulator-SMC
 
 // Marketing Authorisation 
 * identifier.system = $AuthNo
@@ -43,5 +39,5 @@ Description: "Xospata 40 mg, Filmtabletten: Example of a RegulatedAuthorization 
 // * validityPeriod.end = "tbd" // Validity Period End
 
 // Organisation
-* holder.reference = "#holder-Astellas-Pharma-AG" // Marketing Authorisation Holder
-* regulator.reference = "#regulator-SMC" // Medicines Regulatory Agency
+* holder = Reference(holder-Astellas-Pharma-AG)
+* regulator = Reference(regulator-SMC)

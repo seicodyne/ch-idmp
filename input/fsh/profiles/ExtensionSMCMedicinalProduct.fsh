@@ -3,7 +3,7 @@
 Extension: CHIDMPAuthorizedDoseForm
 Id: authorizedDoseForm
 Title: "CH SMC - Authorized Dose Form"
-Description: "Extension for representing the authorized dose form"
+Description: "CH IDMP Extension for representing the authorized dose form"
 * ^context[0].type = #element
 * ^context[=].expression = "MedicinalProductDefinition"
 

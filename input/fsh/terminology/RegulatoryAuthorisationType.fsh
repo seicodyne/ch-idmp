@@ -1,14 +1,14 @@
 ValueSet: ChAuthorisationTypeVS
 Id: ch-authorisation-type-vs
-Title: "CH - Authorisation Type"
-Description: "Value Set for Authorisation Type in Switzerland used by FOPH"
+Title: "CH - Authorisation Type ValueSet"
+Description: "Value Set for Authorisation Type in Switzerland"
 * ^experimental = false
 * include codes from system ChAuthorisationTypeCS
 
 CodeSystem: ChAuthorisationTypeCS
 Id: ch-authorisation-type-cs
-Title: "CH - Authorisation Type"
-Description: "CH EPL - Standard Terms used in Switzerland (aggregations of codes of ValueSets Authorisation Type"
+Title: "CH - Authorisation Type CodeSystem"
+Description: "CH - Standard Terms used in Switzerland (aggregations of codes of ValueSets Authorisation Type"
 * ^experimental = false
 * ^caseSensitive = true
 * ^content = #complete

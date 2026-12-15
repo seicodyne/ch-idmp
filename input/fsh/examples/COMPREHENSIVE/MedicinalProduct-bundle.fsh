@@ -16,11 +16,11 @@ Description: "Comprehensive Beispiel Produkt, Creme und Vaginalzäpfchen: Exampl
 * entry[+]
   * insert bundleEntry(DocumentReference, DocRef-PI-Comprehensive)
 * entry[+]
-  * insert bundleEntry(RegulatedAuthorisation, MA-12345601)
+  * insert bundleEntry(RegulatedAuthorization, MA-12345601)
 * entry[+]
   * insert bundleEntry(PackagedProductDefinition, PMP-Comprehensive-Sample-Combipack)
 * entry[+]
-  * insert bundleEntry(RegulatedAuthorisation, MA-123456002)
+  * insert bundleEntry(RegulatedAuthorization, MA-123456002)
 * entry[+]
   * insert bundleEntry(ManufacturedItemDefinition, MI-Comprehensive-Sample-VaginalPessary) 
 * entry[+]
@@ -63,3 +63,7 @@ Description: "Comprehensive Beispiel Produkt, Creme und Vaginalzäpfchen: Exampl
   * insert bundleEntry(ClinicalUseDefinition, IND-10046950)
 * entry[+]
   * insert bundleEntry(ClinicalUseDefinition, IND-10050348)
+* entry[+]
+  * insert bundleEntry(Organization, holder-Example-AG)
+* entry[+]
+  * insert bundleEntry(Organization, regulator-SMC)

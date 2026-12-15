@@ -1,14 +1,19 @@
 Profile: CHIDMPMedicinalProductDefinition
 Parent: MedicinalProductDefinition
 Id: ch-idmp-medicinalproductdefinition
-Title: "MedicinalProductDefinition"
+Title: "CH IDMP MedicinalProductDefinition"
 Description: "Profile of the MedicinalProductDefinition resource for representing the detailed data of medicinal products." 
-* . ^short = "MedicinalProductDefinition"
+* . ^short = "CH IDMP MedicinalProductDefinition"
 
 // Medicinal Product Identifier (MPID)
-* identifier.system 1..
-* identifier.system = $MPID // Vorschlag für SMC Naming System
-* identifier.value 1..
+* identifier ^slicing.discriminator[+].type = #value
+* identifier ^slicing.discriminator[=].path = "system"
+* identifier ^slicing.rules = #open
+* identifier contains MPID 0..1
+
+* identifier[MPID].system 1..1
+* identifier[MPID].system = $MPID (exactly)
+* identifier[MPID].value 1..1
 
 // * domain
 * domain from EMADomainVS (required)
@@ -135,30 +140,15 @@ Description: "Profile of the MedicinalProductDefinition resource for representin
 * attachedDocument ^short = "Professional information and/or patient information"
 * attachedDocument only Reference(CHIDMPDocumentReference)
 
-// Marketing Status
+// Marketing Status 
+* marketingStatus 0..1
 
 // Marketing Status Country
 * marketingStatus.country = $country#CH
 
-// Marketing Status - Swissmedic and Refdata codings
-* marketingStatus.status.coding 1..*
-* marketingStatus.status.coding ^slicing.discriminator[0].type = #value
-* marketingStatus.status.coding ^slicing.discriminator[0].path = "system"
-* marketingStatus.status.coding ^slicing.rules = #open
-* marketingStatus.status.coding contains
-    SMC 0..1 and
-    Refdata 0..1
-
-// Swissmedic Marketing Status
-* marketingStatus.status.coding[SMC] from ChSMCMarketingStatusVS (required)
-* marketingStatus.status.coding[SMC].system 1..1
-* marketingStatus.status.coding[SMC].system = $SMC-MarketingStatusCS (exactly)
-* marketingStatus.status.coding[SMC].code 1..1
-
-// Refdata Marketing Status
-* marketingStatus.status.coding[Refdata] from ChRefdataMarketingStatusVS (required)
-* marketingStatus.status.coding[Refdata].system 1..1
-* marketingStatus.status.coding[Refdata].system = $Refdata-MarketingStatusCS (exactly)
-* marketingStatus.status.coding[Refdata].code 1..1
-
-// Documentation: Marketing Status is sliced as the status for Medicinal Products is using a different code system as the status of the Packaged Medicinal Products
+// Marketing Status - only Refdata codes are permitted
+* marketingStatus.status.coding 1..1
+* marketingStatus.status.coding from ChRefdataMarketingStatusVS (required)
+* marketingStatus.status.coding.system 1..1
+* marketingStatus.status.coding.system = $Refdata-MarketingStatusCS (exactly)
+* marketingStatus.status.coding.code 1..1

@@ -40,8 +40,3 @@ Description: "Padcev 20 mg, Pulver für ein Konzentrat zur Herstellung einer Inf
 * name[de-CH][=].usage[0].country = $country#CH "Switzerland" // Country: https://hl7.org/fhir/R4/valueset-iso3166-1-2.html
 * name[de-CH][=].usage[=].language = $language#de-CH // Language http://hl7.org/fhir/R4/valueset-languages.html
 
-// Marketing Status
-* marketingStatus[+].country = $country#CH "Switzerland"
-* marketingStatus[=].status.coding[SMC] = $SMC-MarketingStatusCS#7560050074000003 "No interruption of distribution reported"
-// Marketing Status Date
-* marketingStatus[=].dateRange.start = "2011-09-11"

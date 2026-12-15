@@ -1,6 +1,6 @@
 ValueSet: EdqmCombinedTermVS
 Id: edqm-combined-term
-Title: "EDQM - Combined Term"
+Title: "EDQM - Combined Term ValueSet"
 Description: "Value Set for the Combined Terms from EDQM used by SMC"
 * ^experimental = false
 * ^identifier.use = #official

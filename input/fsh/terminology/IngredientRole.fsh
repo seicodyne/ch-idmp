@@ -1,13 +1,13 @@
 ValueSet: ChSMCIngredientRoleVS
 Id: ch-SMC-ingredient-role
-Title: "CH SMC - Ingredient Role"
+Title: "CH SMC - Ingredient Role ValueSet"
 Description: "Value Set for the Ingredient Role from SMC"
 * ^experimental = false
 * include codes from system ChSMCIngredientRoleCS
 
 CodeSystem: ChSMCIngredientRoleCS
 Id: ch-SMC-ingredient-role
-Title: "CH SMC - Ingredient Role"
+Title: "CH SMC - Ingredient Role Code System"
 Description: "CH - Standard Terms used in Switzerland (aggregations of codes of ValueSets Funktion des Inhaltsstoffes)"
 * ^experimental = false
 * ^caseSensitive = true

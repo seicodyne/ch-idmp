@@ -3,8 +3,6 @@ InstanceOf: CHIDMPRegulatedAuthorization
 Usage: #example
 Title: "12345601"
 Description: "Comprehensive Sample Combipack: Example of a RegulatedAuthorization (Marketing Authorization)"
-* contained[+] = holder-Example-AG
-* contained[+] = regulator-SMC
 
 // Marketing Authorisation
 * identifier.system = $AuthNo
@@ -18,8 +16,8 @@ Description: "Comprehensive Sample Combipack: Example of a RegulatedAuthorizatio
 * validityPeriod.end = "2028-11-06" // Validity Period End
 
 // Organisations
-* holder.reference = "#holder-Example-AG" // Marketing Authorisation Holder
-* regulator.reference = "#regulator-SMC" // Medicines Regulatory Agency
+* holder = Reference(holder-Example-AG)
+* regulator = Reference(regulator-SMC)
 
 // ---------------------------------------------------------------------------------------------------------------------------
 
@@ -28,8 +26,6 @@ InstanceOf: CHIDMPRegulatedAuthorization
 Usage: #example
 Title: "123456002"
 Description: "Comprehensive Sample Combipack: Example of a RegulatedAuthorization (Marketing Authorization)"
-* contained[+] = holder-Example-AG
-* contained[+] = regulator-SMC
 
 // Marketing Authorisation 
 * identifier.system = $AuthNo
@@ -43,5 +39,5 @@ Description: "Comprehensive Sample Combipack: Example of a RegulatedAuthorizatio
 * validityPeriod.end = "2028-11-06" // Validity Period End
 
 // Organisation
-* holder.reference = "#holder-Example-AG" // Marketing Authorisation Holder
-* regulator.reference = "#regulator-SMC" // Medicines Regulatory Agency
+* holder = Reference(holder-Example-AG)
+* regulator = Reference(regulator-SMC)

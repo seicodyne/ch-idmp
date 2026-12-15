@@ -1,13 +1,13 @@
 ValueSet: ChSMCAdditionalMonitoringIndicatorVS
 Id: ch-SMC-additional-monitoring-indicator
-Title: "CH SMC - Additional Monitoring Indicator"
+Title: "CH SMC - Additional Monitoring Indicator ValueSet"
 Description: "Value Set for the Additional Monitoring Indicator from SMC"
 * ^experimental = false
 * include codes from system ChSMCAdditionalMonitoringIndicatorCS
 
 CodeSystem: ChSMCAdditionalMonitoringIndicatorCS
 Id: ch-SMC-additional-monitoring-indicator
-Title: "CH SMC - Additional Monitoring Indicator"
+Title: "CH SMC - Additional Monitoring Indicator CodeSystem"
 Description: "CH - Standard Terms used in Switzerland (aggregations of codes of ValueSets Additional Monitoring Indicator"
 * ^experimental = false
 * ^caseSensitive = false

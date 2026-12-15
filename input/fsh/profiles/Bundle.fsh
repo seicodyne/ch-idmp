@@ -1,9 +1,9 @@
 Profile: CHIDMPBundle
 Parent: Bundle
 Id: ch-idmp-bundle
-Title: "Bundle"
+Title: "CH IDMP Bundle"
 Description: "Profile of the Bundle resource for representing the set of resources collected into a single package." 
-* . ^short = "Bundle"
+* . ^short = "CH IDMP Bundle"
 * type = #collection (exactly)
 
 // Require at least one entry, and each entry must contain a resource
@@ -22,7 +22,8 @@ Description: "Profile of the Bundle resource for representing the set of resourc
     ManufacturedItemDefinitionEntry 0..* MS and
     AdministrableProductDefinition 0..* MS and
     Ingredient 1..* MS and
-    OtherCHResourcesEntry 0..* MS
+    OtherCHResourcesEntry 0..* MS and
+    Organization 0..* MS
 
 // Slice 1: MedicinalProductDefinition (exactly one)
 * entry[MedicinalProductDefinitionEntry].resource only CHIDMPMedicinalProductDefinition
@@ -30,19 +31,22 @@ Description: "Profile of the Bundle resource for representing the set of resourc
 // Slice 2: PackagedProductDefinition (at least one)
 * entry[PackagedProductDefinitionEntry].resource only CHIDMPPackagedProductDefinition
 
-// Slice 3: ManufacturedItemDefinitionEntry (at least one)
+// Slice 3: ManufacturedItemDefinition (optional, multiple)
 * entry[ManufacturedItemDefinitionEntry].resource only CHIDMPManufacturedItemDefinition
 
-// Slice 4: AdministrableProductDefinition (at least one)
+// Slice 4: AdministrableProductDefinition (optional, multiple)
 * entry[AdministrableProductDefinition].resource only CHIDMPAdministrableProductDefinition
 
-// Slice 5: AdministrableProductDefinition (at least one)
+// Slice 5: Ingredient (at least one)
 * entry[Ingredient].resource only CHIDMPIngredient
 
 // Slice 6: Other CH-IDMP resources (optional, multiple)
 * entry[OtherCHResourcesEntry].resource only CHIDMPRegulatedAuthorization or
                                              CHIDMPClinicalUseDefinitionIndication or
                                              CHIDMPDocumentReference
+
+// Slice 7: Organization (optional, multiple)
+* entry[Organization].resource only CHIDMPOrganization
 
 RuleSet: bundleEntry(type, id)
 * fullUrl = "http://fhir.ch-idmp.smc.admin.ch/{type}/{id}"

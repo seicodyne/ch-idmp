@@ -1,6 +1,6 @@
 CodeSystem: EdqmCS
 Id: edqm-standardterms
-Title: "EDQM - Standard Terms"
+Title: "EDQM - Standard Terms Code System"
 Description: "EDQM - Standard Terms used in Switzerland (see original codes system defined in https://standardterms.edqm.eu/#)"
 * ^url = "http://standardterms.edqm.eu"
 * ^experimental = false

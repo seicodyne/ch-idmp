@@ -47,6 +47,6 @@ Description: "Padcev 20 mg, Pulver für ein Konzentrat zur Herstellung einer Inf
 
 // Packaged Medicinal Product.Marketing Status
 * marketingStatus[+].country = $country#CH "Switzerland"
-* marketingStatus[=].status.coding[Refdata] = $Refdata-MarketingStatusCS#756002026002 "Marketed"
+* marketingStatus[=].status.coding[0] = $Refdata-MarketingStatusCS#756002026002 "Marketed"
 // Marketing Status Date
 * marketingStatus[=].dateRange.start = "2011-09-11"

@@ -1,8 +1,8 @@
 # CH IDMP (R5)
 FHIR® Implementation Guide for the 'Swiss IDMP Pilot Project' of the IDMP Usergroup.
 
-* Current Stable Version of the ePL project of FOPH: not yet available
-* [CI Build](https://bageplstoragepoc.z1.web.core.windows.net/)
+* Current Stable Version of the ePL project of FOPH: 
+* [CI Build](https://fhir.ch/ig/ch-epl/1.0.1/)
 * Future Version of the ch-idmp project of SMC: not yet available
 * [CI Build](https://to-be-defined)
 

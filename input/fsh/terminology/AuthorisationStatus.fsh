@@ -1,13 +1,13 @@
 ValueSet: ChSMCAuthorisationStatusVS
 Id: ch-SMC-authorisation-status
-Title: "CH SMC - Authorisation Status"
+Title: "CH SMC - Authorisation Status ValueSet"
 Description: "Value Set for the Authorisation Status from SMC"
 * ^experimental = false
 * include codes from system ChSMCAuthorisationStatusCS
 
 CodeSystem: ChSMCAuthorisationStatusCS
 Id: ch-SMC-authorisation-status
-Title: "CH SMC - Authorisation Status"
+Title: "CH SMC - Authorisation Status CodeSystem"
 Description: "CH - Standard Terms used in Switzerland (aggregations of codes of ValueSets Zulassungsstatus)"
 * ^experimental = false
 * ^caseSensitive = false

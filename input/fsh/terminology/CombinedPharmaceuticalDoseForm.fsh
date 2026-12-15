@@ -1,6 +1,6 @@
 ValueSet: EdqmCombinedPharmaceuticalDoseFormVS
 Id: edqm-combined-pharmaceutical-dose-form
-Title: "EDQM - Combined Pharmaceutical Dose Form"
+Title: "EDQM - Combined Pharmaceutical Dose Form ValueSet"
 Description: "Value Set for the Combined Pharmaceutical Dose Froms from EDQM used by SMC"
 * ^experimental = false
 * ^identifier.use = #official

@@ -1,6 +1,6 @@
 ValueSet: EdqmUnitOfPresentationVS
 Id: edqm-unit-of-presentation
-Title: "EDQM - Unit of Presentation"
+Title: "EDQM - Unit of Presentation ValueSet"
 Description: "Value Set for the Unit of Presentation from EDQM used by SMC"
 * ^experimental = false
 * ^identifier.use = #official

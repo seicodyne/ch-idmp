@@ -1,5 +1,5 @@
 ### Introduction
-This chapter provides an overview on the Data Pipeline of medicinal product information in Switzerland and provided an overview on the planned IDMP/FHIR implementations. 
+This chapter provides an overview of the medicinal product information data pipeline in Switzerland and the planned IDMP/FHIR implementations.
 
 According to the Federal Council’s response to National Council question No. 22.7054, the introduction of IDMP in Switzerland is planned. Please find the summary below:
 
@@ -7,8 +7,8 @@ The introduction of ISO IDMP in Switzerland is planned, with Swissmedic preparin
 
 - **Schweizer Nationalrat - Antwort des Bundesrates zu IDMP vom 07.03.2022:**/ [https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20227054](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20227054){:target="_blank"}
 
-### Stakeholder
-Different stakeholders are involved in the implementation of IDMP and FHIR in Switzerland. The main driver for the implementation of IDMP are:
+### Stakeholders
+Different stakeholders are involved in the implementation of IDMP and FHIR in Switzerland. The main drivers for the implementation of IDMP are:
 - Swissmedic
 - Federal Office of Public Health
 - Refdata Foundation
@@ -114,7 +114,7 @@ The diagram illustrates the broader Swiss medicinal product information ecosyste
 
 {% include img.html img="medicinal-product-data-pipeline-ch.png" caption="Fig. 1: Data Pipeline" width="100%" %}
 
-### Usefull Links
+### Useful Links
 - **Schweizer Nationalrat - Antwort des Bundesrates zu IDMP vom 07.03.2022:**/ [https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20227054](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20227054){:target="_blank"}
 - **Swissmedic:** [https://www.swissmedic.ch/swissmedic/de/home/services/submissions/idmp.html](https://www.swissmedic.ch/swissmedic/de/home/services/submissions/idmp.html){:target="_blank"}
 - **FOPH ePL official project page:** [https://www.bag.admin.ch/de/elektronische-plattform-leistungen-epl](https://www.bag.admin.ch/de/elektronische-plattform-leistungen-epl){:target="_blank"}

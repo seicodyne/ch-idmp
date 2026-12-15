@@ -1,13 +1,13 @@
 ValueSet: ChSMCAuthorisationCategoryVS
 Id: ch-SMC-authorisation-category
-Title: "CH SMC - Authorisation Category"
+Title: "CH SMC - Authorisation Category ValueSet"
 Description: "Value Set for the Authorisation Category from SMC"
 * ^experimental = false
 * include codes from system ChSMCAuthorisationCategoryCS
 
 CodeSystem: ChSMCAuthorisationCategoryCS
 Id: ch-SMC-authorisation-category
-Title: "CH SMC - Authorisation Category"
+Title: "CH SMC - Authorisation Category CodeSystem"
 Description: "CH - Standard Terms used in Switzerland (aggregations of codes of ValueSets Authorisation Category)"
 * ^experimental = false
 * ^caseSensitive = false

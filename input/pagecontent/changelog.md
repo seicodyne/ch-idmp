@@ -1,8 +1,34 @@
 All significant changes to this FHIR implementation guide will be documented on this page.
 
-### Fixes from HL7 Ballot on fhir-idmp issues (October 2026)
+### Fixes from HL7 Ballot on fhir-idmp issues (October - December 2026)
 
-#### Fixes 
+#### Fixes 15.12.2026
+- [#11](https://github.com/seicodyne/ch-idmp/issues/11) / [#21](https://github.com/seicodyne/ch-idmp/issues/21): Further adjustments to SNOMED CT aliases and version references in the marketing status terminology
+- [#20](https://github.com/seicodyne/ch-idmp/issues/20): PackagedProductDefinition - Marketing status restricted to Refdata terminology
+- [#32](https://github.com/seicodyne/ch-idmp/issues/32): MedicinalProductDefinition - Further refinement of the marketing status binding, removal of SMC and Refdata coding slices, and exclusive use of Refdata terminology
+- [#33](https://github.com/seicodyne/ch-idmp/issues/33): Holder and regulator references constrained to the CH IDMP Organization profile
+- Updated medicinal product and packaged medicinal product examples to reflect the revised marketing status model
+- Updated the Bundle profile and bundle examples to support standalone CH IDMP Organization instances
+- Updated Organization examples and their descriptions
+- [#34](https://github.com/seicodyne/ch-idmp/issues/34): CH SMC Substance - Alignment with the official UNII CodeSystem URI and correction of the content mode to fragment
+
+#### Fixes 29.10.2026
+- [#11](https://github.com/seicodyne/ch-idmp/issues/11) / [#21](https://github.com/seicodyne/ch-idmp/issues/21): Further adjustments to SNOMED CT aliases and version references in the marketing status terminology
+- [#20](https://github.com/seicodyne/ch-idmp/issues/20): PackagedProductDefinition - Marketing status restricted to Refdata terminology
+- [#32](https://github.com/seicodyne/ch-idmp/issues/32): MedicinalProductDefinition - Further refinement of the marketing status binding, removal of SMC and Refdata coding slices, and exclusive use of Refdata terminology
+- [#33](https://github.com/seicodyne/ch-idmp/issues/33): Holder and regulator references constrained to the CH IDMP Organization profile
+- Updated medicinal product and packaged medicinal product examples to reflect the revised marketing status model
+- Updated the Bundle profile and bundle examples to support standalone CH IDMP Organization instances
+- Updated Organization examples and their descriptions
+
+#### Fixes 15.10.2026
+- [#21](https://https://github.com/seicodyne/ch-idmp/issues/21): SNOMED CT issues
+- [#22](https://https://github.com/seicodyne/ch-idmp/issues/22): Ingredients in AdministrableProductDefinition
+- [#28](https://https://github.com/seicodyne/ch-idmp/issues/28): Profiles - Titles
+- [#35](https://https://github.com/seicodyne/ch-idmp/issues/35): Artifacts: several CodeSystems, ValueSets and examples share the same title 
+- [#39](https://github.com/seicodyne/ch-idmp/issues/39): Profiles - Identifier slicing, removal of unused NamingSystems and aliases, dependency updates and FSH cleanups
+
+#### Fixes 14.10.2026
 - [#11](https://https://github.com/seicodyne/ch-idmp/issues/11): Incorrect SNOMED-CT
 - [#12](https://https://github.com/seicodyne/ch-idmp/issues/12): Changelog link is displayed twice on the home page
 - [#15](https://https://github.com/seicodyne/ch-idmp/issues/15): Typo in the substance text code 86FCX28PTU

@@ -1,6 +1,6 @@
 ValueSet: EdqmRouteOfAdministrationVS
 Id: edqm-route-of-administration
-Title: "EDQM - Route Of Administration"
+Title: "EDQM - Route Of Administration ValueSet"
 Description: "Value Set for the Route Of Administration from EDQM"
 * ^experimental = false
 * ^identifier.use = #official

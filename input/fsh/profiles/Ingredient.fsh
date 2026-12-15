@@ -1,11 +1,9 @@
 Profile: CHIDMPIngredient
 Parent: Ingredient
 Id: ch-idmp-ingredient
-Title: "Ingredient"
+Title: "CH IDMP Ingredient"
 Description: "Profile of the Ingredient resource for representing the material used in the preparation of a medicinal/pharmaceutical product."
-* . ^short = "Ingredient"
-
-* status 
+* . ^short = "CH IDMP Ingredient"
 
 * for only Reference(CHIDMPMedicinalProductDefinition or CHIDMPAdministrableProductDefinition or CHIDMPManufacturedItemDefinition)
 

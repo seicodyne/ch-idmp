@@ -1,17 +1,18 @@
 ValueSet: ChSMCSubstanceVS
 Id: ch-SMC-substance
-Title: "CH SMC - Substance"
+Title: "CH SMC - Substance ValueSet"
 Description: "Value Set for the Substances from SMC"
 * ^experimental = false
 * include codes from system ChSMCSubstanceCS
 
 CodeSystem: ChSMCSubstanceCS
 Id: ch-SMC-substance
-Title: "CH SMC - Substance"
-Description: "CH - Standard Terms used in Switzerland (aggregations of codes of ValueSets Substanzen)"
+Title: "CH SMC - Substance CodeSystem"
+Description: "Subset of UNII substance codes provided by Swissmedic."
+* ^url = $SMC-SubstanceCS
 * ^experimental = false
 * ^caseSensitive = true
-* ^content = #complete
+* ^content = #fragment
 * #283FTA936D "((1R,3S)-1-amino-3-((S)-6-(2-methoxyphenethyl)-5,6,7,8-tetrahydronaphthalen-2-yl)cyclopentyl)methanol"
 * #DO49L93R8A "((1R,3S)-1-amino-3-((S)-6-(2-methoxyphenethyl)-5,6,7,8-tetrahydronaphthalen-2-yl)cyclopentyl)methanol hydrochloride"
 * #7D9OME8BVV "((1R,3S)-1-amino-3-((S)-6-(2-methoxyphenethyl)-5,6,7,8-tetrahydronaphthalen-2-yl)cyclopentyl)methanol phosphate"

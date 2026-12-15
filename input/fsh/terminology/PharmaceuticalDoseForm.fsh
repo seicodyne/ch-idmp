@@ -1,6 +1,6 @@
 ValueSet: EdqmPharmaceuticalDoseFormVS
 Id: edqm-pharmaceutical-dose-form
-Title: "EDQM - Pharmaceutical Dose Form"
+Title: "EDQM - Pharmaceutical Dose Form ValueSet"
 Description: "Value Set for the Pharmaceutical Dose Form"
 * ^experimental = false
 * ^identifier.use = #official

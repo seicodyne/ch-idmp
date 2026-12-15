@@ -1,13 +1,13 @@
 ValueSet: EMADomainVS
 Id: ema-domain
-Title: "EMA - Domain"
+Title: "EMA - Domain ValueSet"
 Description: "Value Set for the Domain from EMA used by SMC"
 * ^experimental = false
 * include codes from system EMADomainCS
 
 CodeSystem: EMADomainCS
 Id: ema-domain
-Title: "EMA - Domain"
+Title: "EMA - Domain CodeSystem"
 Description: "CH - Standard Terms used in Switzerland (aggregations of codes of Value Set for the Domain from EMA used by SMC)"
 * ^url = "http://spor.ema.europa.eu/v1/lists/100000000004"
 * ^experimental = false

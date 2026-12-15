@@ -40,6 +40,6 @@ Description: "Xospata 40 mg, Filmtabletten: Example of a PackagedProductDefiniti
 
 // Marketing Status
 * marketingStatus[+].country = $country#CH "Switzerland"
-* marketingStatus[=].status.coding[Refdata] = $Refdata-MarketingStatusCS#756002026002 "Marketed"
+* marketingStatus[=].status.coding[0] = $Refdata-MarketingStatusCS#756002026002 "Marketed"
 // Marketing Status Date
 * marketingStatus[=].dateRange.start = "2020-09-24"
