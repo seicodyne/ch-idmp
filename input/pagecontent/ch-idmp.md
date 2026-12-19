@@ -75,7 +75,7 @@ The **IDMP User Group** is a dedicated community within Refdata focusing on the 
 The IDMP User Group acts as a bridge between **regulatory authorities, data providers, and implementers**, ensuring that Refdata remains compliant, interoperable, and up-to-date with global standards.
 
 ### Data Pipeline
-The following datapipeline overview illustrates the dataflow of medicinal product data in the Swiss health landscape. The focus of this FHIR-IG is the datacommunication between FOPH (3) and Health Insurance Companies (9).
+The following datapipeline overview illustrates the dataflow of medicinal product data in the Swiss health landscape. The focus of this FHIR-IG is the data communication between FOPH (3) and Health Insurance Companies (9).
 
 The red marked lines indicate all communications planned to be moved to FHIR within the next 5 - 10 years. This includes the following Organisations and steps:
 
@@ -85,16 +85,16 @@ The red marked lines indicate all communications planned to be moved to FHIR wit
 1. RefData Foundation
 1. Value-added Data Provider
 1. Medical Software Provider
-1. Helathcare Provider (Hospitals, Medical Office, Pharmacies, Residential Home)
+1. Healthcare Provider (Hospitals, Medical Office, Pharmacies, Residential Home)
 1. Care Receiver (Patient, Care giver)
 1. Health Insurance Companies
 
 FOPH is publishing the information on reimbursed products via the Spezialitätenliste website ((3) to www) and via FHIR ((3) - (9)).
-The Green arrows indicate the FHIR exchanges currently under development. They cover the data export by FOPH (this FHIR-IG), the data communication by Swissmedic (see [smc-idmp](smc-idmp.html)) and the export of strucuterd data by Refdata (SAI, Simis).
+The Green arrows indicate the FHIR exchanges currently under development. They cover the data export by FOPH (this FHIR-IG), the data communication by Swissmedic (see [smc-idmp](smc-idmp.html)) and the export of structured data by Refdata (SAI, Simis).
 
 {% include img.html img="medicinal-product-data-pipeline-ch.png" caption="Fig. 1: Data Pipeline" width="100%" %}
 
-### Usefull Links
+### Useful Links
 - **Schweizer Nationalrat - Antwort des Bundesrates zu IDMP vom 07.03.2022:**/ [https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20227054](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20227054){:target="_blank"}
 - **Swissmedic:** [https://www.swissmedic.ch/swissmedic/de/home/services/submissions/idmp.html](https://www.swissmedic.ch/swissmedic/de/home/services/submissions/idmp.html){:target="_blank"}
 - **FOPH ePL official project page:** [https://www.bag.admin.ch/de/elektronische-plattform-leistungen-epl](https://www.bag.admin.ch/de/elektronische-plattform-leistungen-epl){:target="_blank"}

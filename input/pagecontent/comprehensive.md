@@ -3,7 +3,7 @@ This chapter presents various products in the IDMP / FHIR format.
 ### Comprehensive Sample Combipack
 The following data example illustrates the composition of the product Comprehensive Sample Combipack.
 
-This dataexample is a not existing product created to represent a full data example with all datafields filled.
+This dataexample is a non-existing product created to represent a full data example with all data fields filled.
 The data for this phantasy product is a combination of...
 
 

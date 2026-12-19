@@ -9,7 +9,7 @@ The IDMP standard consists of 5 standards:
 - ISO 11239: Pharmaceutical dose forms, units of presentation, routes of administration and packaging
 - ISO 11240: Units of Measurements
 
-For these five ISO standards, there are approximately two dozen associated standards, technical specifications, and technical reports, detailing futher specifications and usecases.
+For these five ISO standards, there are approximately two dozen associated standards, technical specifications, and technical reports, detailing further specifications and usecases.
 
 For general use, the main standard ISO 11615 is of relevance only. 
 
@@ -127,8 +127,8 @@ Main identifiers in IDMP:
 
 - **Medicinal Product Identifier (MPID):** Assigned by regulatory agency. Identifies the medicinal product.  
 - **Packaged Medicinal Product Identifier (PCID):** Assigned by regulatory agency. Identifies specific pack sizes.  
-- **Pharmaceutical Product Identifier (PhPID):** Assigned by the Upsala Monitoring Center on request by the regulatory agency. Identifies administered products by substance, strength, and dose form.  
-- **Substance Identifier:** Initially UNII (assigned by the FDA, Food and Drug Administraion of the USA) and Substance-ID (assigned by EMA, European Medicines Agency); eventually GSID (assigned by the UMC, Upsala Monitoring Center).  
+- **Pharmaceutical Product Identifier (PhPID):** Assigned by the Uppsala Monitoring Center on request by the regulatory agency. Identifies administered products by substance, strength, and dose form.  
+- **Substance Identifier:** Initially UNII (assigned by the FDA, Food and Drug Administration of the USA) and Substance-ID (assigned by EMA, European Medicines Agency); eventually GSID (assigned by the UMC, Uppsala Monitoring Center).  
 - **Organisation Identifier:** Identifies agencies, marketing authorisation holders, manufacturers, and distributors. In Switzerland, currently the partner number and the EU ORG-ID/LOC-ID are accepted.  
 
 ---
@@ -165,7 +165,7 @@ The base data model for this Swiss ISO-IDMP FHIR IG is based on ISO 11615. The s
 #### IDMP Datamodel for Authorised Medicinal Products (German – Switzerland)
 {% include img.html img="ISO_11615_2017-Datamodel-Medicinal_Product_de-CH.png" caption="Fig. 3: IDMP Datamodel - Authorised Medicinal Products (German – Switzerland)" %}
 
-### Usefull Links
+### Useful Links
 
 #### ISO
 - [ISO 11615:2017](https://www.iso.org/standard/70150.html){:target="_blank"}

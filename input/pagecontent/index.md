@@ -5,7 +5,7 @@ Please add your feedback via the 'Propose a change'-link in the footer.
 [Changelog](changelog.html) with significant changes, open and closed issues.
 
 ### Introduction
-CH IDMP is a project of the Refdata Foundation Switzerland to enable stuctured datacommunication of medicinal product information in IDMP/FHIR. 
+CH IDMP is a project of the Refdata Foundation Switzerland to enable structured data communication of medicinal product information in IDMP/FHIR. 
 
 This is a draft implementation guide as basis for the first IDMP pilot project planned for the year 2027. 
 
@@ -47,7 +47,7 @@ The following documents have been defined (and described in more detail on the r
 
 **Download**: You can download this implementation guide in the [npm format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](package.tgz).
 
-**Download**: You can download this implementation guide as an htmp zip]from [here](full-ig.zip).
+**Download**: You can download this implementation guide as an HTML zip from [here](full-ig.zip).
 
 ### Collaboration
 This guide is the product of collaborative work undertaken with participants from:

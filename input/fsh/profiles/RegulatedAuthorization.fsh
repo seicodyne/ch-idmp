@@ -33,5 +33,5 @@ Description: "Profile of the RegulatedAuthorization resource for representing th
 // Marketing authorisation holder (Organisation)
 * holder ^type.aggregation = #contained
 
-// Medicines Regulatory Agency (Orgsanisation)
+// Medicines Regulatory Agency (Organisation)
 * regulator ^type.aggregation = #contained

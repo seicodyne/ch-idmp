@@ -6,7 +6,7 @@ The following data example illustrates the composition of the product Padcev 30 
 #### Description
 Padcev ist indiziert zur Behandlung von Erwachsenen mit lokal fortgeschrittenem oder metastasiertem Urothelkarzinom (mUC), die eine platinhaltige Chemotherapie im neoadjuvanten/adjuvanten, lokal fortgeschrittenen oder metastasierten Setting erhalten haben und die während oder nach der Behandlung mit einem Inhibitor des programmierten Zelltodrezeptors-1 (PD-1) oder des programmierten Zelltod-Liganden 1 (PD-L1) einen Progress oder einen Rückfall der Erkrankung erlitten haben. 
 
-{% include img.html img="padcev30.jpg" caption="Fig. 1: PADCEV 30 mg" width="250 px" %}
+{% include img.html img="padcev30.jpg" caption="Fig. 1: PADCEV 30 mg" width="250px" %}
 
 #### FHIR Examples
 Representation of IDMP data attributes as FHIR XML and JSON:
